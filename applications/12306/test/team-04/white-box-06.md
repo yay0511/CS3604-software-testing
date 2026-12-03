@@ -17,6 +17,8 @@ The baseline cancellation tests cover the first cancellation, persistence, and r
 
 ## Preconditions and reproduction steps
 
+Python 3.8+ with SQLite is required and no third-party package is needed. The script creates a fresh in-memory database, signs in as the seeded `booking_cancel_user`, creates and cancels an available G1001 business-class order, then submits cancellation for that same order again.
+
 1. Open a shell in `applications/12306/test/team-04/`.
 2. Run `python3 run_fault_tests.py`.
 3. Inspect the `white-box-06` JSON line in `evidence.log`.

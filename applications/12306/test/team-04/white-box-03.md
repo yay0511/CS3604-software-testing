@@ -17,6 +17,8 @@ The baseline passenger tests cover valid creation, missing required values, dupl
 
 ## Preconditions and reproduction steps
 
+Python 3.8+ with SQLite is required and no third-party package is needed. The script creates a fresh in-memory database, signs in as the seeded `passenger_manager_user`, and submits a complete passenger record with `passenger_type=Infant`.
+
 1. Open a shell in `applications/12306/test/team-04/`.
 2. Run `python3 run_fault_tests.py`.
 3. Inspect the `white-box-03` JSON line in `evidence.log`.

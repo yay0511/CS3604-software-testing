@@ -17,6 +17,8 @@ The baseline tests cover missing, duplicate, password, email, and agreement case
 
 ## Preconditions and reproduction steps
 
+Python 3.8+ with SQLite is required and no third-party package is needed. The script creates a fresh in-memory database and supplies valid registration data except for `nationality=Narnia`.
+
 1. Open a shell in `applications/12306/test/team-04/`.
 2. Run `python3 run_fault_tests.py`.
 3. Inspect the `white-box-02` JSON line in `evidence.log`.
